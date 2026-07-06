@@ -1,0 +1,20 @@
+{
+  "name": "carrybee-dashboard-next",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "start:standalone": "node .next/standalone/server.js"
+  },
+  "engines": { "node": ">=18.17" },
+  "dependencies": {
+    "next": "14.2.5",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "googleapis": "^144.0.0",
+    "google-auth-library": "^9.14.1",
+    "jose": "^5.9.6"
+  }
+}
